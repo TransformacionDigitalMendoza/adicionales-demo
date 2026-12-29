@@ -1,0 +1,17 @@
+{
+  "name": "adicionales",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.0",
+    "jspdf": "^3.0.0",
+    "jspdf-autotable": "^5.0.0",
+    "pdf-lib": "^1.17.1"
+  }
+}
